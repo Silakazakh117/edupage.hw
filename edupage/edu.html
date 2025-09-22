@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timetable Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+
+    .container {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: 60px 1fr;
+      height: 100vh;
+    }
+
+    header {
+      grid-column: 1 / 3;
+      background: #b5165b;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+
+    nav {
+      background: #2f80c0;
+      color: white;
+      padding: 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav li {
+      margin: 15px 0;
+    }
+
+    main {
+      background: white;
+      padding: 20px;
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+
+    .timetable {
+      display: grid;
+      grid-template-columns: 80px repeat(5, 1fr); 
+      grid-auto-rows: 60px; 
+      border: 1px solid #ddd;
+    }
+
+
+    .time, .day, .lesson {
+      border: 1px solid #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      padding: 5px;
+    }
+
+    .day {
+      background: #f0f0f0;
+      font-weight: bold;
+    }
+
+
+    .time {
+      background: #fafafa;
+      font-weight: bold;
+    }
+
+    .math { background: #d6a5f5; }
+    .pe { background: #f5a5a5; }
+    .web { background: #a5d6f5; }
+    .lang { background: #f5d9a5; }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Timetable</h1>
+    </header>
+
+  
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>Notifications</li>
+        <li>Grades</li>
+        <li>Curriculum</li>
+        <li>Results</li>
+      </ul>
+    </nav>
+
+    
+    <main>
+      <div class="title">2F-1 - ЕБ</div>
+      <div class="timetable">
+       
+        <div></div>
+        <div class="day">Mon</div>
+        <div class="day">Tue</div>
+        <div class="day">Wed</div>
+        <div class="day">Thu</div>
+        <div class="day">Fri</div>
+
+   
+        <div class="time">8:30</div>
+        <div class="lesson math">Math</div>
+        <div class="lesson lang">Kazakh</div>
+        <div class="lesson lang">English</div>
+        <div class="lesson math">Math</div>
+        <div class="lesson math">Math</div>
+
+
+        <div class="time">9:15</div>
+        <div class="lesson pe">PE</div>
+        <div class="lesson pe">PE</div>
+        <div class="lesson math">Math</div>
+        <div class="lesson web">Web</div>
+        <div class="lesson lang">Business Lang</div>
+
+        
+        <div class="time">10:15</div>
+        <div class="lesson lang">Kazakh</div>
+        <div class="lesson web">Web</div>
+        <div class="lesson web">Web</div>
+        <div class="lesson web">Web</div>
+        <div class="lesson web">Web</div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
